@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply bg-background text-textPrimary antialiased selection:bg-primary/20;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
